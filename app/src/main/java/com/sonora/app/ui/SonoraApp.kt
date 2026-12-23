@@ -166,8 +166,7 @@ private fun SpotifyOnboardingScreen(hazeState: HazeState, onConnect: () -> Unit)
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Text("Your Albums.
-Your Exact Vibe.", color = Color.White, fontSize = 32.sp, fontWeight = FontWeight.ExtraBold, lineHeight = 36.sp)
+        Text("Your Albums.\nYour Exact Vibe.", color = Color.White, fontSize = 32.sp, fontWeight = FontWeight.ExtraBold, lineHeight = 36.sp)
         Spacer(Modifier.height(12.dp))
         Text(
             "Link Spotify to pull your profile, log up to 5 albums like Letterboxd, and unlock 3 vibe-matched picks via MusicBrainz.",
