@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keep class com.sonora.app.model.** { *; }
+-keep class com.sonora.app.data.** { *; }
